@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/scan",
+      "destination": "/rcbid/",
+      "permanent": false
+    },
+    {
       "source": "/ecosystem",
       "destination": "/#portfolio",
       "permanent": false
